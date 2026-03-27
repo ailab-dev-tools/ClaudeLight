@@ -26,12 +26,12 @@ macOS menubar indicator that tells you when Claude is in peak hours (reduced lim
 
 ### Download
 
-Grab the latest `.app` from [GitHub Releases](https://github.com/ailab-x/ClaudeLight/releases).
+Grab the latest `.app` from [GitHub Releases](https://github.com/ailab-dev-tools/ClaudeLight/releases).
 
 ### Build from source
 
 ```bash
-git clone https://github.com/ailab-x/ClaudeLight.git
+git clone https://github.com/ailab-dev-tools/ClaudeLight.git
 cd ClaudeLight
 ./scripts/build.sh
 open build/ClaudeLight.app
